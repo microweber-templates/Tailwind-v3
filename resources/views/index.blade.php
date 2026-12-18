@@ -9,9 +9,9 @@
                 <div class="container py-5 text-white">
                     <div class="row align-items-center gy-4">
                         <div class="col-lg-7">
-                            <h1 class="mb-3">Pages for shops that already have a counter</h1>
-                            <p>Lumen Row designs the marketing site around the room you sell from. The first screen names the offer. The rest of the page shows the goods, the hours, and one way to visit.</p>
-                            <p class="mb-0">Book a working session</p>
+                            <h1 class="mb-3 text-white">Pages for shops that already have a counter</h1>
+                            <p class="text-white">Lumen Row designs the marketing site around the room you sell from. The first screen names the offer. The rest of the page shows the goods, the hours, and one way to visit.</p>
+                            <p class="mb-0 text-white">Book a working session</p>
                         </div>
                         <div class="col-lg-5">
                             <img loading="lazy" class="img-fluid w-100" src="{{ template_asset('img/content/hero.jpg') }}" alt="">
@@ -70,8 +70,8 @@
         <section class="section" style="background-image:url('{{ template_asset('img/content/computers.jpg') }}');background-size:cover;background-position:center;">
             <div style="background:rgba(0,0,0,.5);">
                 <div class="container py-5 text-white">
-                    <h2 class="mb-3">The notebook already on the desk is enough</h2>
-                    <p class="mb-0">We review the page on the machine you use to take orders. Nothing new has to be bought before the first draft.</p>
+                    <h2 class="mb-3 text-white">The notebook already on the desk is enough</h2>
+                    <p class="mb-0 text-white">We review the page on the machine you use to take orders. Nothing new has to be bought before the first draft.</p>
                 </div>
             </div>
         </section>
