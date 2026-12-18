@@ -42,7 +42,7 @@
 
         <section class="section">
             <div class="container py-5 text-center">
-                <img loading="lazy" class="img-fluid w-100 mb-4" src="{{ template_asset('img/content/story.jpg') }}" alt="">
+                <img loading="lazy" class="img-fluid w-100 mb-4" src="{{ template_asset('img/content/season.jpg') }}" alt="">
                 <h2 class="mb-3">A page that still reads next season</h2>
                 <p class="mb-0">When the crates change, we change the offer and leave the layout. The page stays useful after the first harvest is gone.</p>
             </div>
@@ -52,13 +52,13 @@
             <div class="container py-5">
                 <div class="row gy-4">
                     <div class="col-lg-6">
-                        <img loading="lazy" class="img-fluid w-100" src="{{ template_asset('img/content/sky.jpg') }}" alt="">
+                        <img loading="lazy" class="img-fluid w-100" src="{{ template_asset('img/content/type-card.jpg') }}" alt="">
                         <h2 class="h4 mt-3">Type you can read across the table</h2>
                         <p>Headlines are set large enough to read while you stand. Body type stays on one column.</p>
                         <p>See a type sample</p>
                     </div>
                     <div class="col-lg-6">
-                        <img loading="lazy" class="img-fluid w-100" src="{{ template_asset('img/content/sky-wide.jpg') }}" alt="">
+                        <img loading="lazy" class="img-fluid w-100" src="{{ template_asset('img/content/linen.jpg') }}" alt="">
                         <h2 class="h4 mt-3">Color taken from the room</h2>
                         <p>We sample the cloth, the wood, and the plaster, then use those colors on the page.</p>
                         <p>See a color set</p>
@@ -80,7 +80,7 @@
             <div class="container py-5">
                 <div class="row gy-4 align-items-center">
                     <div class="col-lg-6">
-                        <img loading="lazy" class="img-fluid w-100" src="{{ template_asset('img/content/cartridges.jpg') }}" alt="">
+                        <img loading="lazy" class="img-fluid w-100" src="{{ template_asset('img/content/proof.jpg') }}" alt="">
                     </div>
                     <div class="col-lg-6">
                         <h2 class="mb-3">Proofs you can hold</h2>
@@ -135,7 +135,7 @@
             </div>
         </section>
 
-        <section class="section" style="background-image:url('{{ template_asset('img/content/asteroids.jpg') }}');background-size:cover;background-position:center;">
+        <section class="section" style="background-image:url('{{ template_asset('img/content/dusk.jpg') }}');background-size:cover;background-position:center;">
             <div style="background:rgba(0,0,0,.55);">
                 <div class="container py-5 text-white">
                     <h2 class="mb-3">Read it in the room it was made for</h2>
