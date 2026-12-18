@@ -138,8 +138,8 @@
         <section class="section" style="background-image:url('{{ template_asset('img/content/dusk.jpg') }}');background-size:cover;background-position:center;">
             <div style="background:rgba(0,0,0,.55);">
                 <div class="container py-5 text-white">
-                    <h2 class="mb-3">Read it in the room it was made for</h2>
-                    <p class="mb-0">The last check is on the shop floor after dusk, with the lights on the goods. Visit the studio on Harbor Lane when you want the page read aloud.</p>
+                    <h2 class="mb-3 text-white">Read it in the room it was made for</h2>
+                    <p class="mb-0 text-white">The last check is on the shop floor after dusk, with the lights on the goods. Visit the studio on Harbor Lane when you want the page read aloud.</p>
                 </div>
             </div>
         </section>
