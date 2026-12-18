@@ -1,0 +1,11 @@
+{
+    "name": "Tailwind",
+    "alias": "tailwind",
+    "description": "Tailwind — a thin child of the Base template.",
+    "keywords": [],
+    "priority": 100,
+    "providers": [
+        "Templates\\Tailwind\\Providers\\TailwindTemplateServiceProvider"
+    ],
+    "files": []
+}
